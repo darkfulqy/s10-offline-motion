@@ -1,0 +1,33 @@
+{
+  "sdk": "aebe93a7db39ecfec01af40ba269b8456b733d94",
+  "suites": {
+    "three": {
+      "logs_checked": 2,
+      "trials": 36,
+      "versions": 3,
+      "original_sha256": "45c20422c3f8aecd858e03a75496241447ee7a9cba73a33525983cf5dd794e23",
+      "repeat_sha256": "45c20422c3f8aecd858e03a75496241447ee7a9cba73a33525983cf5dd794e23"
+    },
+    "corners21": {
+      "logs_checked": 2,
+      "trials": 34,
+      "versions": 3,
+      "original_sha256": "85397fb3a2830a929e5eeb0c76320118e395b21c4687f18b0674995c0354978f",
+      "repeat_sha256": "85397fb3a2830a929e5eeb0c76320118e395b21c4687f18b0674995c0354978f"
+    },
+    "extended21": {
+      "logs_checked": 2,
+      "trials": 40,
+      "versions": 3,
+      "original_sha256": "fedc21a89e5b3bfa07e267f4ced694f3913cadbff8b5babd91390de7089dc49b",
+      "repeat_sha256": "fedc21a89e5b3bfa07e267f4ced694f3913cadbff8b5babd91390de7089dc49b"
+    },
+    "unseen21": {
+      "logs_checked": 2,
+      "trials": 58,
+      "versions": 3,
+      "original_sha256": "c69a9d59b061eb51d5b18aef1fe4feae95cd55d6b807bf2eb4d967967f6199bd",
+      "repeat_sha256": "c69a9d59b061eb51d5b18aef1fe4feae95cd55d6b807bf2eb4d967967f6199bd"
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "created_utc": "2026-12-21 08:14:35 UTC",
+  "experiment": "software simulation only, paired fixed inputs. No transport, physical I/O or model updates",
+  "control_period_ms": 20,
+  "physics_dt_ms": 1,
+  "startWarmTicks": "varies by scenario",
+  "holdTicks": 600,
+  "stopTicks": 200,
+  "steadyTicks": [
+    100,
+    600
+  ],
+  "fields": [
+    "id",
+    "heading_rad",
+    "added_mass_kg",
+    "frictionMultiplier",
+    "perturbationSeed",
+    "warmTicks"
+  ],
+  "test_cases": [
+    [
+      "r1",
+      -0.395,
+      0.17,
+      0.804,
+      175345,
+      296
+    ],
+    [
+      "r2",
+      2.805,
+      0.49,
+      1.038,
+      316820,
+      238
+    ],
+    [
+      "r3",
+      -2.68,
+      0.39,
+      1.154,
+      499618,
+      252
+    ],
+    [
+      "r4",
+      0.822,
+      0.13,
+      0.973,
+      174716,
+      216
+    ],
+    [
+      "r5",
+      1.57,
+      0.46,
+      0.748,
+      980762,
+      267
+    ],
+    [
+      "r6",
+      0.07,
+      0.63,
+      1.017,
+      105639,
+      244
+    ],
+    [
+      "r7",
+      2.301,
+      0,
+      1.186,
+      105718,
+      299
+    ],
+    [
+      "r8",
+      -1.528,
+      0.26,
+      0.957,
+      105841,
+      221
+    ]
+  ],
+  "axes": [
+    "linear_x",
+    "linear_y",
+    "angular_yaw"
+  ],
+  "single_commands": [
+    0.05,
+    -0.05
+  ],
+  "conditions": [
+    "nominal at each reserved scene",
+    "one 20 ms control output delay during command only in r2,r5,r7,r8 on y-axis ±0.05",
+    "two successive sign reversals in r3,r6, 4 s each, no output delay"
+  ],
+  "comparison": [
+    "unmodified stock",
+    "previous candidate",
+    "selected revision"
+  ],
+  "metrics": [
+    "directed mean velocity and minimum 1s mean",
+    "time fraction and integral of velocity opposite to command",
+    "peak and RMS torque per actuator and worst difference against same stock motor",
+    "target jump, lurch (RMS of 20 ms velocity differences), tilt",
+    "mean velocity in 2s after release"
+  ],
+  "interpretation": "Report all cases, no clipping, no dropping failures. No changes to the selected candidate after the held-out tests. Primary endpoint is directed 1s response in static single-axis cases. In addition, count any higher maximum per-motor RMS and quantify each actuator separately; torque is not temperature. Compare lateral smoothness to previous version, not only stock. Failure to complete or no motion in requested direction counts as failure."
+}

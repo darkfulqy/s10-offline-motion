@@ -1,0 +1,38 @@
+[
+  {
+    "amplitude": 0.0,
+    "hip": 0.081,
+    "hip_extra": 0.003,
+    "knee": 0.512,
+    "lift": 0.0,
+    "spread": 0.004
+  },
+  {
+    "amplitude": 1.5782,
+    "hip": 0.1929,
+    "hip_extra": -0.0203,
+    "knee": 0.4666,
+    "lift": 0.2381,
+    "offset": -0.4,
+    "period": 0.32,
+    "phase_roll": 0.022,
+    "phases": "same",
+    "shift": 0.1593,
+    "support": 0.735,
+    "wheel": 0.75,
+    "yaw_gain": 3.0
+  },
+  {
+    "amplitude": 1.655,
+    "hip": 0.173,
+    "knee": 0.425,
+    "lift": 0.22,
+    "offset": -1.75,
+    "period": 0.4,
+    "phases": "axle",
+    "shift": -0.139,
+    "support": 0.783,
+    "wheel": 9.357,
+    "yaw_gain": 5.68
+  }
+]
